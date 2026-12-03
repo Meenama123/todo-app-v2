@@ -1,0 +1,26 @@
+:root {
+  --bg-color: #FDFBF7;      /* Warm off-white background */
+  --card-bg: #FFFFFF;
+  --text-main: #333333;
+  --text-muted: #8C857A;
+  --accent: #D97757;        /* Terracotta */
+  --accent-hover: #C26346;
+  --border-color: #EAE5DF;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-main);
+  display: flex;
+  justify-content: center;
+  padding-top: 60px;
+  padding-bottom: 60px;
+  min-height: 100vh;
+}
